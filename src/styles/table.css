@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+.table-container {
+  width: 100%; /* يشغل كامل المساحة الممكنة */
+  max-width: 1200px; /* الحد الأقصى 1200px */
+  margin: 20px auto; /* توسيط أفقياً */
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(142, 68, 173, 0.1);
+  padding: 0;
+}
+
+table {
+  width: 100%; /* يشغل كامل عرض الحاوية */
+  border-collapse: collapse;
+  background-color: #1e1e1e;
+}
+
+th,
+td {
+  border: 1px solid #444;
+  padding: 12px 15px;
+  text-align: left;
+  color: #ccc8b9;
+}
+
+th {
+  background-color: #8e44ad;
+  color: #1e1e1e;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+tr {
+  border-bottom: 1px solid #444;
+}
+
+tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+tr:last-child {
+  border-bottom: none;
+}
+
+tr:hover {
+  background-color: #333;
+}
+
+td a {
+  color: #8e44ad;
+  text-decoration: none;
+  font-size: 1.2em; /* ضبط الحجم ليكون متناسق */
+  transition: color 0.3s ease;
+}
+
+td a:hover {
+  color: #7d3c98;
+}
+
+/* responsiveness for smaller screens */
+@media (max-width: 768px) {
+  .table-container {
+    width: 95%;
+    padding: 10px;
+  }
+
+  td a {
+    font-size: 1em;
+  }
+
+  th,
+  td {
+    padding: 8px 10px;
+  }
+}

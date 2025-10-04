@@ -1,23 +1,42 @@
-import logo from './logo.svg';
+import { useState } from 'react';
 import './App.css';
+import RepoTable from './components/RepoTable';
+import SearchBar from './components/SearchBar';
+import UserCard from './components/UserCard';
+import { getUserData, getUserRepos } from './services/githubApi';
 
 function App() {
+  const [user, setUser] = useState(null);
+  const [repos, setRepos] = useState([]);
+  const [error, setError] = useState(null);
+  const [loading, setLoading] = useState(false);
+
+  const handleSearch = async (username) => {
+    setLoading(true);
+    setError(null);
+    setUser(null);
+    setRepos([]);
+
+    try {
+      const userData = await getUserData(username);
+      const reposData = await getUserRepos(username);
+      setUser(userData);
+      setRepos(reposData);
+    } catch (err) {
+      setError('User not found or API error');
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>GitHub User Search </h1>
+      <SearchBar onSearch={handleSearch} />
+      {loading && <p>Loading...</p>}
+      {error && <p>{error}</p>}
+      <UserCard user={user} />
+      <RepoTable repos={repos} />
     </div>
   );
 }
