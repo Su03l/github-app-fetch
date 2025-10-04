@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# 📄 GitHub Profile & Repos Viewer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🔹 Overview
 
-## Available Scripts
+هذا المشروع عبارة عن تطبيق ويب بسيط باستخدام React.js يسمح للمستخدمين بعرض معلومات حساب GitHub لأي مستخدم عام، بما في ذلك:
 
-In the project directory, you can run:
+- صورة الملف الشخصي (avatar)
+- اسم المستخدم (username)
+- السيرة الذاتية (bio)
+- عدد المتابعين (followers) وعدد المتابعين لهم (following)
+- جميع المستودعات (repositories) مع تفاصيلها في جدول
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🔹 Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### بحث باسم المستخدم:
 
-### `npm test`
+إدخال اسم المستخدم في خانة البحث، والضغط على زر "بحث" لجلب البيانات.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### عرض معلومات المستخدم:
 
-### `npm run build`
+- صورة الملف الشخصي (avatar)
+- اسم المستخدم
+- Bio
+- Followers / Following / Repos Count
+- زر للذهاب إلى الصفحة الشخصية على GitHub
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### جدول المستودعات:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Name:** اسم المشروع
+- **Full Name:** المسار الكامل للمشروع
+- **Stars:** عدد النجوم
+- **Forks:** عدد النسخ Fork
+- **Language:** اللغة الأساسية
+- **Created At:** تاريخ الإنشاء
+- **Visit:** رابط لفتح المشروع في GitHub
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### واجهة جذابة ومتجاوبة:
 
-### `npm run eject`
+- تصميم modern مع Flexbox
+- ألوان متناسقة (#1e1e1e, #8e44ad, #ccc8b9)
+- hover effects للكارد والجدول
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🔹 Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **Frontend:** React.js
+- **HTTP Requests:** Axios
+- **CSS Styling:** CSS3 (Flexbox, hover effects, responsive design)
+- **API:** GitHub REST API v3
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🔹 Installation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. **Clone the repository:**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+git clone https://github.com/yourusername/github-profile-viewer.git
+Navigate to the project directory:
 
-### Code Splitting
+cd github-profile-viewer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+npm install
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Start the development server:
 
-### Advanced Configuration
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+افتح المتصفح على:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+http://localhost:3000
 
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🔹 Usage
+1. أدخل اسم مستخدم GitHub في خانة البحث.
+2. اضغط على زر "بحث".
+3. ستظهر الكارد مع صورة المستخدم وبياناته الأساسية.
+4. أسفل الكارد سيظهر جدول يضم جميع المستودعات مع تفاصيلها وروابطها.
+
+---
+
+## 🔹 Future Improvements
+- إضافة **pagination** للمستودعات لو أكثر من 100 repo
+- **Dark / Light mode toggle**
+- **فلترة المستودعات حسب الاسم أو اللغة**
+- **تحميل البيانات كـ JSON**
+- **إضافة دعم للمستخدمين الخاصين** عبر GitHub Personal Access Token
+```
