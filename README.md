@@ -1,5 +1,9 @@
 # 📄 GitHub Profile & Repos Viewer
 
+<p align="center">
+  <img src="./github-fetch.png" alt="GitHub Profile & Repos Viewer Preview" width="800"/>
+</p>
+
 ## 🔹 Overview
 
 هذا المشروع عبارة عن تطبيق ويب بسيط باستخدام React.js يسمح للمستخدمين بعرض معلومات حساب GitHub لأي مستخدم عام، بما في ذلك:
@@ -46,10 +50,10 @@
 
 ## 🔹 Tech Stack
 
-- **Frontend:** React.js
-- **HTTP Requests:** Axios
-- **CSS Styling:** CSS3 (Flexbox, hover effects, responsive design)
-- **API:** GitHub REST API v3
+- **Frontend:** React.js  
+- **HTTP Requests:** Axios  
+- **CSS Styling:** CSS3 (Flexbox, hover effects, responsive design)  
+- **API:** GitHub REST API v3  
 
 ---
 
